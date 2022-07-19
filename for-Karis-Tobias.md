@@ -18,7 +18,8 @@ With many different software programs running in many different locations, logs 
 - [Logstash](https://www.elastic.co/logstash/), to feed the logs to ElasticSearch
 - [ElasticSearch](https://www.elastic.co/elasticsearch/), to search and analyze the logs
 - [Kibana](https://www.elastic.co/kibana/), to visualize (make charts) the data in ElasticSearch
-Together, this is called the ELK stack.
+
+Together, this is called the _ELK stack_.
 
 The storage capacity of ElasticSearch is limited, so as logs get older, they are often moved to a cloud storage service like Amazon Simple Storage Solution (aka [AWS S3 Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)). However, once the logs are moved to S3, they are no longer searchable. Sometimes, the capacity of ElasticSearch can hold 2 weeks worth of logs, but you need analyze an incident that happened 4 weeks ago.
 
