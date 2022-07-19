@@ -24,7 +24,7 @@ The storage capacity of ElasticSearch is limited, so as logs get older, they are
 
 Our product allows the user to easily move only the logs they need back into ElasticSearch for analysis with a browser based user interface.
 
-### Project Limitation
+### Project Limitations
 - logs must be in JSON format
 - logs must be stored in Amazon S3
 - must have logstash, ElasticSearch, and Kibana
@@ -33,13 +33,16 @@ Our product allows the user to easily move only the logs they need back into Ela
 - a user who is self hosting their own ELK stack, but ElasticSearch is no longer able to hold all they logs needed for analysis
 
 ## What are the existing apps/services on the market that are similar to yours? (aka your competition)
-- DataDog
-- Papertrial
+- [DataDog](https://www.datadoghq.com/)
+- [Papertrail](https://www.papertrail.com/)
 
 ## What makes your project/app/service different from others online? (your unique selling point USP)
-- an open source product that integrates with the user's already existing ELK stack
+- an open source product
+- integrates with user's existing ELK stack (DataDog and Papertrail are complete replacements for a self-hosted ELK stack)
+
 ## What sort of feeling would you like the brand to exude? (fun, serious, calm, corporate, classy etc)
 TBD
+
 ## Did you have any ideas with how you wanted the brand to look? Are there any symbols, shapes or colors that come to mind?
 
 Here is a current screenshot (the logo is ElasticSearch's logo): 
