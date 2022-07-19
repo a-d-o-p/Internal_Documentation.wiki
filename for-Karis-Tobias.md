@@ -46,4 +46,4 @@ TBD
 ## Did you have any ideas with how you wanted the brand to look? Are there any symbols, shapes or colors that come to mind?
 
 Here is a current screenshot (the logo is ElasticSearch's logo): 
-![screenshot of our Poject](https://github.com/a-d-o-p/Internal_Documentation/blob/main/Screenshot%202022-07-19%20075327.jpg)
+![screenshot of our Poject](https://github.com/a-d-o-p/Internal_Documentation/blob/main/Screenshot%202022-07-19%20101017.jpg)
