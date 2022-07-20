@@ -1,5 +1,5 @@
 ## What is the project’s name and why was it given this name?
-[Arroyo](https://en.wikipedia.org/wiki/Arroyo_(creek)) is a dry creek bed that temporarily fills and flows after a sufficient rain. It is a metaphor for our functionality. 
+![Arroyo](https://en.wikipedia.org/wiki/Arroyo_(creek)) is a dry creek bed that temporarily fills and flows after a sufficient rain. It is a metaphor for our functionality. 
 
 ![pic of arroyo](https://commons.wikimedia.org/wiki/File:Las_Cruces_Arroyo.jpg)
 ## What does your project do? What doesn’t it do? (What are the limitations?)
