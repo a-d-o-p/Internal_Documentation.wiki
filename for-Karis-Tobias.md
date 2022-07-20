@@ -44,7 +44,7 @@ Our product allows the user to easily move only the logs they need back into Ela
 - integrates with user's existing ELK stack (DataDog and Papertrail are complete replacements for a self-hosted ELK stack)
 
 ## What sort of feeling would you like the brand to exude? (fun, serious, calm, corporate, classy etc)
-TBD
+refreshing, fun, classy
 
 ## Did you have any ideas with how you wanted the brand to look? Are there any symbols, shapes or colors that come to mind?
 
