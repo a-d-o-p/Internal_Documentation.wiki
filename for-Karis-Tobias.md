@@ -48,7 +48,7 @@ refreshing, fun, classy
 
 ## Did you have any ideas with how you wanted the brand to look? Are there any symbols, shapes or colors that come to mind?
 
-To symbolize re-hydration and Arroyo, we were thinking blue-greens and warmer beige/terra-cotta:
+To symbolize re-hydration and Arroyo, we were thinking blue-greens like a lake at the bottom of the Grand Canyon and warmer beige/terra-cotta:
 
 ![color ideas](https://github.com/a-d-o-p/Internal_Documentation/blob/main/arroyo_color_ideas.jpg)
 
